@@ -1,0 +1,15 @@
+---
+
+Devices:
+      - device_type: cisco_ios
+        host: america1
+        username: cassie
+        password: poop123
+
+
+
+  
+      - device_type: cisco_ios
+        host: EMEA
+        username: cassie
+        password: poop123
